@@ -1,3 +1,5 @@
+> **Historical scaffold:** This folder preserves the early design and backend scaffold. The maintained application, current setup instructions, tests, and deployment guides are in [abhi0007-tech/SS-action-Inbox](https://github.com/abhi0007-tech/SS-action-Inbox). The plans below describe the original proposal and may differ from the shipped implementation.
+
 # Screenshot Action Inbox
 
 Turn saved screenshots into organized information and user-approved tasks.
