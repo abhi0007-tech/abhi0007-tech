@@ -1,6 +1,6 @@
 # Screenshot Action Inbox — Backend
 
-## Phase 2: FastAPI foundation
+## FastAPI foundation
 
 Implemented:
 - FastAPI application factory (`app/main.py`)
@@ -10,7 +10,7 @@ Implemented:
 - Typed health endpoint (`app/api/routes/health.py`, `app/schemas/health.py`)
 - Configuration and API tests (`tests/`)
 
-Screenshot upload, SQLite persistence, extraction and tasks are planned for later phases.
+This backend foundation does not implement screenshot upload, SQLite persistence, extraction, authentication, or tasks. Use the [maintained application](https://github.com/abhi0007-tech/SS-action-Inbox) for those endpoints and to run the frontend in this repository.
 
 ## Requirements
 

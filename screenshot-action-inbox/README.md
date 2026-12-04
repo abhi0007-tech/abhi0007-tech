@@ -1,55 +1,38 @@
-> **Historical scaffold:** This folder preserves the early design and backend scaffold. The maintained application, current setup instructions, tests, and deployment guides are in [abhi0007-tech/SS-action-Inbox](https://github.com/abhi0007-tech/SS-action-Inbox). The plans below describe the original proposal and may differ from the shipped implementation.
-
 # Screenshot Action Inbox
 
-Turn saved screenshots into organized information and user-approved tasks.
+This folder contains the React frontend and the original FastAPI backend foundation for Screenshot Action Inbox.
 
-> Status: Phase 1 design and project scaffold only. No application, AI integration, or tests have been implemented or validated yet.
+The complete, maintained application is in **[abhi0007-tech/SS-action-Inbox](https://github.com/abhi0007-tech/SS-action-Inbox)**. Use that repository for the working end-to-end app, current API, tests, storage, and deployment guides.
 
-## The problem
-Screenshots of college notices, bills, events, and job openings often get buried in a gallery. Important details and deadlines become hard to find.
+## Included here
 
-## Planned first release
-1. Upload a PNG or JPEG screenshot.
-2. Extract structured information using a vision-capable AI model.
-3. Review the proposed information beside the original image.
-4. Correct and save it.
-5. Approve suggested tasks, then track their completion.
-6. Search, filter, and delete saved items.
+| Directory | Contents |
+| --- | --- |
+| [frontend](frontend/README.md) | React inbox, sign-in, screenshot uploads, processing status, and task editing |
+| [backend](backend/README.md) | FastAPI application factory, configuration, logging, error handling, health endpoint, and foundation tests |
+| [docs](docs/design.md) | Original design proposals and implementation plans |
 
-Initial categories: notices/events, bills, and job openings. Unknown details remain empty; ambiguous dates require review.
+The frontend was copied from maintained-app commit [6a19108](https://github.com/abhi0007-tech/SS-action-Inbox/commit/6a19108553aa8604c97018455071d1edf256dd4b). It requires that app's backend API; the backend foundation here does not provide the authentication, OCR, or task endpoints.
 
-## Planned technology
-| Component | Choice | Purpose |
-| --- | --- | --- |
-| Frontend | React and Vite | Inbox, upload, review, tasks |
-| Backend | Python and FastAPI | APIs and application rules |
-| Validation | Pydantic | Request and extraction schemas |
-| Extraction | Vision model API, provider undecided | Interpret image content |
-| Persistence | SQLite | Records, corrections, tasks |
-| Images | Local storage initially | Original screenshots |
-| Tests | pytest | Backend behavior and failure handling |
-| Packaging | Docker, later | Reproducible setup |
-| CI | GitHub Actions, later | Automated checks |
+## Run the frontend
 
-Versions and provider capabilities will be checked against official documentation during implementation.
+Start the maintained backend on `http://127.0.0.1:8000`, then from this repository's root:
 
-## Design documents
+```powershell
+Set-Location screenshot-action-inbox/frontend
+npm.cmd ci
+npm.cmd run dev
+```
+
+Use Node.js 22. Open [localhost:5173](http://127.0.0.1:5173). See the [frontend guide](frontend/README.md) for build commands and API configuration.
+
+## Design notes
+
+The documents below preserve the original proposal and may differ from the maintained implementation:
+
 - [Architecture and workflow](docs/design.md)
 - [Proposed data model](docs/data-model.md)
 - [Proposed API contracts](docs/api-contracts.md)
-- [Phases and completion criteria](docs/roadmap.md)
+- [Original roadmap](docs/roadmap.md)
 
-## Layout
-- `backend/app/`: future API, configuration, schemas, services, provider adapter, persistence
-- `backend/tests/`: future backend tests
-- `frontend/`: future React application
-- `docs/`: Phase 1 decisions
-
-## Setup
-There is no runnable application yet. Phase 2 will add a tested FastAPI health endpoint, dependency configuration, and exact setup commands. The optional `.env.example` contains no credentials; no API key is needed for Phase 1.
-
-## Boundaries
-The first release is a local, single-user application. Reminders, calendar writes, authentication, OCR fallback, RAG, and semantic search are future work. Public multi-user deployment requires access control and further operational work.
-
-Never commit private screenshots, real bills, credentials, local databases, or proprietary work material. Use synthetic or redacted examples for demonstrations.
+Keep private screenshots, credentials, databases, and generated build output out of Git.
