@@ -1,36 +1,22 @@
-# Hi, I'm Abhishek Badwaik
+# Abhishek Badwaik
 
-**Software & AI/ML Engineer · Python · Backend Development · GenAI**
+**Software Engineer**
 
-I build practical software that connects reliable APIs, useful interfaces, and AI workflows. I hold an M.Tech in Computer Science & Engineering (AI) from **NIT Hamirpur** and previously worked as a **Graduate Technical Intern at Intel**.
+I build Python APIs and AI workflows. During my internship at Intel, I worked on semiconductor design automation and certificate tracking. I hold an M.Tech in Computer Science & Engineering (AI) from NIT Hamirpur.
 
 ## Featured projects
 
-### [Screenshot Action Inbox](https://github.com/abhi0007-tech/SS-action-Inbox)
+### Shared Space
 
-Turn PNG/JPEG screenshots into editable tasks, with a private inbox and a link back to the original image.
+Roommates can claim items on a shared shopping list, split the bill by amount or percentage, and see who owes whom after a repayment. Built with React, FastAPI, and PostgreSQL.
 
-- **Built with:** React, FastAPI, SQLAlchemy, SQLite, Tesseract, and Groq.
-- **Engineering focus:** account isolation, asynchronous processing, validated LLM output, failure recovery, and container deployment.
-- **Explore:** [Architecture](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/ARCHITECTURE.md) · [Setup and tests](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/DEVELOPMENT.md) · [API](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/API.md)
+[Try the live app](https://shared-expense-tracker-3n6d.onrender.com/) · [Source code](https://github.com/abhi0007-tech/Shared-Expense-Tracker)
 
-### [Shared Space — Shared Expense Tracker](https://github.com/abhi0007-tech/Shared-Expense-Tracker)
+### Screenshot Action Inbox
 
-A mobile-friendly app for shared shopping, expense splitting, balances, and repayment records.
+Upload a screenshot of a chat or bill and review the tasks it contains. A FastAPI background job extracts text with Tesseract and validates the model’s output before saving each task with its source image.
 
-- **Built with:** React, FastAPI, SQLAlchemy, PostgreSQL, and Alembic.
-- **Features:** group shopping lists, equal/percentage/exact splits, balances, and dated activity.
-- **Explore:** [Project and setup](https://github.com/abhi0007-tech/Shared-Expense-Tracker#readme) · [Development](https://github.com/abhi0007-tech/Shared-Expense-Tracker/blob/main/docs/DEVELOPMENT.md)
-
-## Technical toolkit
-
-| Area | Tools and interests |
-| --- | --- |
-| Languages and backend | Python, SQL, FastAPI, asyncio, REST APIs |
-| Frontend | React |
-| GenAI | LangChain, LangGraph, RAG, embeddings, tool-using agents |
-| ML and deep learning | PyTorch, CNNs, computer vision, anomaly detection |
-| Engineering | Docker, Git, GitHub Actions, CI/CD, PowerShell |
+[Source code](https://github.com/abhi0007-tech/SS-action-Inbox) · [Architecture](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/ARCHITECTURE.md) · [API](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/API.md)
 
 ## Experience
 
@@ -44,7 +30,15 @@ A mobile-friendly app for shared shopping, expense splitting, balances, and repa
 
 - Teach foundational AI and machine learning lab courses.
 
-Intel work is described at a high level; proprietary code and data are not published here.
+## Technical toolkit
+
+| Area | Tools and interests |
+| --- | --- |
+| Languages and backend | Python, SQL, FastAPI, asyncio, REST APIs |
+| Frontend | React |
+| GenAI | LangChain, LangGraph, RAG, embeddings, tool-using agents |
+| ML and deep learning | PyTorch, CNNs, computer vision, anomaly detection |
+| Engineering | Docker, Git, GitHub Actions, CI/CD, PowerShell |
 
 ## Research and ongoing work
 
@@ -55,9 +49,3 @@ Intel work is described at a high level; proprietary code and data are not publi
 
 - **M.Tech, Computer Science & Engineering (AI)** — NIT Hamirpur, 2024–2026
 - **B.Tech, Computer Science & Engineering** — Madhuben and Bhanubhai Patel Institute of Technology, 2019–2023
-
-## Connect
-
-Interested in software engineering, Python/backend development, AI/ML, deep learning, and GenAI/agentic AI opportunities.
-
-Find my public projects here on [GitHub](https://github.com/abhi0007-tech?tab=repositories).
