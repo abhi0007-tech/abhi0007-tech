@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhishek Badwaik</h1>
 
-<p align="center"><strong>Software Engineer · Backend, AI/ML &amp; GenAI</strong></p>
+<p align="center"><strong>Software Engineer · Full-Stack, Deep Learning &amp; GenAI</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhishek-badwaik-624685383/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
@@ -20,11 +20,12 @@
 
 **Graduate Technical Intern · Bengaluru · Jul 2025 – Jul 2026**
 
-- Built agentic AI workflows for semiconductor design automation using Python and LangGraph.
-- Developed a certificate tracking web application with FastAPI and React.
-- Contributed to CI/CD and deployment automation with GitHub Actions, PowerShell, and Docker.
+- **Agentic AI** · Built workflows for semiconductor design automation using Python and LangGraph.
+- **Full-stack Certificate Tracker** · Built a React frontend and FastAPI backend to track certificate expiration.
+- **Checklist automation** · Contributed to a document-processing tool that streamlined checklist preparation.
+- **Deployment and CI/CD** · Containerized applications with Docker and contributed to deployments on Kubernetes and CI/CD automation with GitHub Actions and PowerShell.
 
-**Tech used at Intel** · Python, LangChain, LangGraph, FastAPI, React, GitHub Actions, PowerShell, Docker
+**Tech used at Intel** · Python, LangChain, LangGraph, FastAPI, React, GitHub Actions, PowerShell, Docker, Kubernetes
 
 ---
 
@@ -35,7 +36,7 @@
 | 🤖 LLMs and agentic AI | LangChain, LangGraph, RAG, tool calling, structured outputs |
 | ⚙️ Backend engineering | FastAPI, REST APIs, PostgreSQL, SQLAlchemy |
 | 👁️ Machine learning and deep learning | PyTorch, CNNs, transfer learning, medical imaging, industrial anomaly detection |
-| 🛠️ Full-stack delivery | React, Docker, GitHub Actions, CI/CD |
+| 🛠️ Full-stack delivery | React, Docker, Kubernetes, GitHub Actions, CI/CD |
 
 ---
 
@@ -48,12 +49,12 @@
 ![FastAPI, PostgreSQL, SQLite](https://skillicons.dev/icons?i=fastapi,postgres,sqlite)  
 SQLAlchemy · Alembic · Pydantic
 
-**AI and machine learning**  
+**AI, machine learning, and deep learning**  
 ![PyTorch](https://skillicons.dev/icons?i=pytorch)  
 LangChain · LangGraph · Groq · Tesseract OCR
 
 **Frontend and delivery**  
-![React, Vite, Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=react,vite,docker,git,githubactions)
+![React, Vite, Docker, Kubernetes, Git, GitHub Actions](https://skillicons.dev/icons?i=react,vite,docker,kubernetes,git,githubactions)
 
 ---
 
