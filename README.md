@@ -1,43 +1,62 @@
 <h1 align="center">Hi 👋, I'm Abhishek Badwaik</h1>
 
-<p align="center"><strong>Software Engineer · Backend and Applied AI</strong></p>
+<p align="center"><strong>Software Engineer · Backend, AI/ML &amp; GenAI</strong></p>
 
-## About me
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhishek-badwaik-624685383/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="https://github.com/abhi0007-tech?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292F?style=flat-square&amp;logo=github"></a>
+</p>
 
-I build Python APIs and AI workflows. I completed my M.Tech in Computer Science & Engineering (AI) at NIT Hamirpur. At Intel, I worked on agentic workflows for semiconductor design and built a certificate tracker with FastAPI and React. I teach AI and machine learning labs at Dayananda Sagar University.
+---
 
-## Connect with me
+## 🚀 About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek%20Badwaik-0A66C2?style=flat-square)](https://www.linkedin.com/in/abhishek-badwaik-624685383/)
+- 🏢 **Graduate Technical Intern at Intel** (Jul 2025 – Jul 2026) · Developed an agentic workflow for semiconductor PDK runset generation and built a certificate tracker with FastAPI and React.
+- 🎓 **Assistant Professor at Dayananda Sagar University** (Aug 2026 – Present) · Teach AI and machine learning labs.
+- 🔬 **M.Tech in CSE (AI), NIT Hamirpur** · Researched deep learning for lumbar MRI segmentation and classification.
 
-## Tech stack
+---
+
+## 🧠 What I Work On
+
+| Domain | Focus |
+| --- | --- |
+| 🤖 LLMs and agentic AI | LangChain, LangGraph, RAG, tool calling, structured outputs |
+| ⚙️ Backend engineering | FastAPI, REST APIs, PostgreSQL, SQLAlchemy |
+| 👁️ Machine learning and deep learning | PyTorch, CNNs, transfer learning, medical imaging, industrial anomaly detection |
+| 🛠️ Full-stack delivery | React, Docker, GitHub Actions, CI/CD |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**  
+![Python, JavaScript](https://skillicons.dev/icons?i=py,js)
 
 **Backend and data**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A51D2D?style=flat-square&logo=sqlalchemy&logoColor=white)  
-SQL · Pydantic · Alembic
+![FastAPI, PostgreSQL, SQLite](https://skillicons.dev/icons?i=fastapi,postgres,sqlite)  
+SQLAlchemy · Alembic · Pydantic
 
-**Machine learning and deep learning**  
-![PyTorch](https://img.shields.io/badge/PyTorch-C34127?style=flat-square&logo=pytorch&logoColor=white)  
-Computer vision · CNNs · Transfer learning · Image segmentation · Classification · Anomaly detection
-
-**Generative AI**  
-![LangChain](https://img.shields.io/badge/LangChain-315441?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-315441?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-B83B1F?style=flat-square)  
-RAG · Embeddings · Tool-using agents
+**AI and machine learning**  
+![PyTorch](https://skillicons.dev/icons?i=pytorch)  
+LangChain · LangGraph · Groq · Tesseract OCR
 
 **Frontend and delivery**  
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-786600?style=flat-square&logo=javascript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Git](https://img.shields.io/badge/Git-B74126?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-145FAD?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2466B3?style=flat-square&logo=githubactions&logoColor=white)
+![React, Vite, Docker, Git, GitHub Actions](https://skillicons.dev/icons?i=react,vite,docker,git,githubactions)
 
-## Featured projects
+---
+
+## 📦 Featured Projects
 
 - **Shared Space** · Shared shopping, expense splitting, and repayments for roommates and friends. Built with React, FastAPI, and PostgreSQL. [Source code](https://github.com/abhi0007-tech/Shared-Expense-Tracker) · [Live app](https://shared-expense-tracker-3n6d.onrender.com/)
 - **Screenshot Action Inbox** · Turns screenshots into editable tasks with Tesseract OCR and an LLM. [Source code](https://github.com/abhi0007-tech/SS-action-Inbox) · [Architecture](https://github.com/abhi0007-tech/SS-action-Inbox/blob/main/docs/ARCHITECTURE.md)
 
-## Research
+## 🔬 Research
 
 - **Lumbar MRI analysis** · M.Tech thesis on deep learning for segmentation and classification in lumbar MRI scans.
 - **Industrial visual anomaly detection** · Used pretrained CNN features and nearest-neighbor search to detect defects, achieving **93.71% average image-level AUROC** on MVTec AD. [NIT Hamirpur research announcement](https://www.linkedin.com/posts/department-of-computer-science-and-engineering-nit-hamirpur_the-department-of-computer-science-engineering-activity-7443832596335153152-wG51)
 
-## GitHub stats and contribution streak
+## 📊 GitHub Activity
 
 [![GitHub stats for abhi0007-tech](https://github-readme-stats.vercel.app/api?username=abhi0007-tech&show_icons=true&hide_border=true&theme=github_dark)](https://github.com/abhi0007-tech?tab=repositories)
 
