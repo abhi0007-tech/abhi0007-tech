@@ -11,9 +11,20 @@
 
 ## 🚀 About Me
 
-- 🏢 **Graduate Technical Intern at Intel** (Jul 2025 – Jul 2026) · Developed an agentic workflow for semiconductor PDK runset generation and built a certificate tracker with FastAPI and React.
 - 🎓 **Assistant Professor at Dayananda Sagar University** (Aug 2026 – Present) · Teach AI and machine learning labs.
 - 🔬 **M.Tech in CSE (AI), NIT Hamirpur** · Researched deep learning for lumbar MRI segmentation and classification.
+
+---
+
+## 💼 Intel Experience
+
+**Graduate Technical Intern · Bengaluru · Jul 2025 – Jul 2026**
+
+- Built agentic AI workflows for semiconductor design automation using Python and LangGraph.
+- Developed a certificate tracking web application with FastAPI and React.
+- Contributed to CI/CD and deployment automation with GitHub Actions, PowerShell, and Docker.
+
+**Tech used at Intel** · Python, LangChain, LangGraph, FastAPI, React, GitHub Actions, PowerShell, Docker
 
 ---
 
