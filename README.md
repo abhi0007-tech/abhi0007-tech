@@ -7,7 +7,7 @@
   <a href="https://github.com/abhi0007-tech?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&amp;logo=github"></a>
 </p>
 
-I build Python APIs and AI workflows. At Intel, I worked on semiconductor design automation and certificate tracking. I hold an M.Tech in Computer Science & Engineering (AI) from NIT Hamirpur.
+I build Python APIs and AI workflows, and I research how deep learning can detect defects in industrial images and analyze medical scans. At Intel, I worked on semiconductor design automation and certificate tracking. I hold an M.Tech in Computer Science & Engineering (AI) from NIT Hamirpur.
 
 ## Featured projects
 
@@ -34,6 +34,24 @@ Upload a screenshot of a chat or bill and review the tasks it contains. A FastAP
 ![Docker](https://img.shields.io/badge/Docker-145FAD?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2466B3?style=flat-square&logo=githubactions&logoColor=white)
 
+### Machine learning and deep learning
+
+- **PyTorch and computer vision** · CNN feature extraction, transfer learning, image segmentation, and classification
+- **Anomaly detection and evaluation** · Patch-level embeddings, nearest-neighbor search, defect localization, and image-level AUROC
+
+### Generative AI and agents
+
+- **LangChain, LangGraph, and Groq** · Tool-using agents, retrieval-augmented generation (RAG), embeddings, query routing, and structured LLM outputs
+
+### Software engineering
+
+| Area | Tools |
+| --- | --- |
+| Languages and APIs | Python, SQL, JavaScript, FastAPI, asyncio, REST, Pydantic |
+| Databases | PostgreSQL, SQLite, SQLAlchemy, Alembic |
+| Frontend and OCR | React, Vite, Tesseract |
+| Build and deployment | Git, GitHub Actions, Docker, CI/CD, PowerShell |
+
 ## Experience
 
 **Intel — Graduate Technical Intern** · July 2025 – July 2026
@@ -46,10 +64,21 @@ Upload a screenshot of a chat or bill and review the tasks it contains. A FastAP
 
 - Teach foundational AI and machine learning lab courses.
 
-## Research and ongoing work
+## Research
 
-- **Agentic RAG Documentation Assistant:** exploring query routing, web retrieval, modular search providers, and semantic caching with LangGraph.
-- **Industrial Visual Anomaly Detection:** patch-wise anomaly detection using pretrained CNN features and nearest-neighbor search, evaluated on MVTec AD.
+### Lumbar MRI segmentation and classification
+
+My M.Tech thesis at NIT Hamirpur applied deep learning to segmentation and classification in lumbar MRI scans. I completed the research under the supervision of Dr. Mohammad Khalid Pandit. [Thesis announcement](https://in.linkedin.com/in/abhishek-badwaik-624685383)
+
+### Industrial visual anomaly detection and localization
+
+I built a patch-wise defect detection pipeline using pretrained CNN features and nearest-neighbor search. The system achieved **93.71% average image-level AUROC** on MVTec AD. [NIT Hamirpur research announcement](https://www.linkedin.com/posts/department-of-computer-science-and-engineering-nit-hamirpur_the-department-of-computer-science-engineering-activity-7443832596335153152-wG51)
+
+My broader research interests include unsupervised and self-supervised learning for visual inspection and explainable AI. [Faculty profile](https://mail.dsu.edu.in/abhishek-badwaik)
+
+## Ongoing work
+
+**Agentic RAG Documentation Assistant** · Exploring query routing, web retrieval, modular search providers, and semantic caching with LangGraph.
 
 ## Education
 
